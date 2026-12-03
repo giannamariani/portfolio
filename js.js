@@ -6,39 +6,31 @@ const portfolioData = {
   },
   cards: [
     {
-      image: "AKKO%20Retro%20Phone%20Insurance%20Collage.png",
-      title: "AKKO Device Insurance",
-      caption: "Brand identity, UI direction, and a polished digital experience."
+      image: "images/akko-thumbnail.png",
+      href: "campaign-1.html",
+      title: "AKKO DEVICE INSURANCE",
+      alt: "AKKO device insurance campaign artwork"
     },
     {
-      image:
-        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80",
-      title: "ALTRA",
-      caption: "A product story designed to feel premium and approachable."
+      image: "images/thermacell-thumbnail.png",
+      title: "THERMACELL"
     },
     {
-      image:
-        "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80",
-      title: "Campaign 3",
-      caption: "Visual systems built to convert attention into trust and action."
+      kind: "2030",
+      title: "2030"
     },
     {
-      image:
-        "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80",
-      title: "Campaign 4",
-      caption: "Thoughtful planning and shared creative energy in every detail."
+      image: "images/altra-thumbnail.png",
+      href: "campaign-2.html",
+      title: "ALTRA"
     },
     {
-      image:
-        "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80",
-      title: "Campaign 5",
-      caption: "Clear creative direction paired with practical execution."
+      image: "images/inkwell-thumbnail.png",
+      title: "THE INKWELL BAKERY AND CAFE"
     },
     {
-      image:
-        "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
-      title: "Campaign 6",
-      caption: "A confident narrative that connects audience, product, and purpose."
+      kind: "2030",
+      title: "2030"
     }
   ]
 };
@@ -56,16 +48,24 @@ function renderCards() {
   if (!cardGrid) return;
 
   cardGrid.innerHTML = portfolioData.cards
-    .map(
-      (card, index) => `
-        <a class="card" href="campaign-${index + 1}.html" target="_blank" rel="noopener noreferrer" aria-label="Open ${card.title} in a new tab">
-          <img class="card-image" src="${card.image}" alt="${card.title}" />
+    .map((card) => {
+      const cardTag = card.href ? "a" : "div";
+      const cardAttributes = card.href
+        ? `href="${card.href}" aria-label="Open ${card.title} project in a new tab" target="_blank" rel="noopener noreferrer"`
+        : `aria-label="${card.title} project preview"`;
+      const media = card.image
+        ? `<img class="card-image" src="${card.image}" alt="${card.alt || `${card.title} campaign artwork`}" />`
+        : `<div class="card-image card-placeholder card-placeholder--${card.kind}" role="img" aria-label="${card.title} project artwork preview"><span>${card.title}</span></div>`;
+
+      return `
+        <${cardTag} class="card" ${cardAttributes}>
+          ${media}
           <div class="card-body">
             <h3 class="card-title">${card.title}</h3>
           </div>
-        </a>
-      `
-    )
+        </${cardTag}>
+      `;
+    })
     .join("");
 }
 
