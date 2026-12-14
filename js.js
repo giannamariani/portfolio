@@ -7,30 +7,48 @@ const portfolioData = {
   cards: [
     {
       image: "images/akko-thumbnail.png",
-      href: "campaign-1.html",
+      href: "akko-campaign.html",
       title: "AKKO DEVICE INSURANCE",
-      alt: "AKKO device insurance campaign artwork"
-    },
-    {
-      image: "images/thermacell-thumbnail.png",
-      title: "THERMACELL"
-    },
-    {
-      kind: "2030",
-      title: "2030"
     },
     {
       image: "images/altra-thumbnail.png",
-      href: "campaign-2.html",
+      href: "altra-campaign.html",
       title: "ALTRA"
     },
     {
+      image: "images/thermacell-thumbnail.png",
+      href: "thermacell-campaign.html",
+      title: "THERMACELL"
+    },
+    {
       image: "images/inkwell-thumbnail.png",
+      href: "inkwell-campaign.html",
       title: "THE INKWELL BAKERY AND CAFE"
     },
     {
-      kind: "2030",
-      title: "2030"
+      image: "images/salon-thumbnail.png",
+      href: "salon-campaign.html",
+      title: "SALON DJ",
+    },
+    {
+       image: "images/bridewell-thumbnail.png",
+      href: "bridewell-campaign.html",
+      title: "BRIDEWELL TAVERN"
+    },
+    {
+       image: "images/nabuki-thumbnail.png",
+      href: "nabuki-campaign.html",
+      title: "NABUKI"
+    },
+    {
+       image: "images/pronto-thumbnail.png",
+      href: "pronto-campaign.html",
+      title: "PRONTO ITALIAN SANDWICHES"
+    },
+    {
+       image: "images/labeaute-thumbnail.png",
+      href: "labeaute-campaign.html",
+      title: "LA BEAUTÉ MODERN MEDSPA  "
     }
   ]
 };

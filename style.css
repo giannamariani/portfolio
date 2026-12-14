@@ -1,7 +1,6 @@
 @import url("https://fonts.cdnfonts.com/css/aileron");
 
 :root {
-  --bg: #c7dae5;
   --panel: #ffffff;
   --text: #171717;
   --muted: #5c5c5c;
@@ -38,7 +37,7 @@ p {
 body {
   margin: 0;
   font-family: "Quicksand", sans-serif;
-  background-color: var(--bg);
+  background-color: #ffffff;
   color: var(--text);
 }
 
@@ -627,11 +626,11 @@ img {
   }
 }
 
-.akko-back {
+.akko-back, .altra-back, .INKWELL-back, .thermacell-back, .pronto-back, .nabuki-back, .salon-back, .bridewell-back, .labeaute-back {
   margin: 1.25rem 0 0 max(16px, calc((100% - 1200px) / 2));
 }
 
-.akko-cover {
+.akko-cover, .altra-cover, .INKWELL-cover, .thermacell-cover, .pronto-cover, .nabuki-cover, .salon-cover, .bridewell-cover, .labeaute-cover {
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   align-items: center;
@@ -642,11 +641,11 @@ img {
   padding: 0 0 3rem;
 }
 
-.akko-cover-copy {
+.akko-cover-copy, .altra-cover-copy, .INKWELL-cover-copy, .thermacell-cover-copy, .pronto-cover-copy, .nabuki-cover-copy, .salon-cover-copy, .bridewell-cover-copy, .labeaute-cover-copy {
   min-width: 0;
 }
 
-.akko-title {
+.akko-title, .altra-title, .INKWELL-title, .thermacell-title, .pronto-title, .nabuki-title, .salon-title, .bridewell-title, .labeaute-title {
   margin: 0 0 0.6rem;
   color: var(--text);
   font-family: "liana", script;
@@ -655,7 +654,7 @@ img {
   line-height: 0.9;
 }
 
-.akko-campaign-name {
+.akko-campaign-name, .altra-campaign-name, .INKWELL-campaign-name, .thermacell-campaign-name, .pronto-campaign-name, .nabuki-campaign-name, .salon-campaign-name, .bridewell-campaign-name, .labeaute-campaign-name {
   margin: 0 0 1.25rem;
   font-size: 0.95rem;
   font-weight: 700;
@@ -663,7 +662,7 @@ img {
   text-transform: uppercase;
 }
 
-.akko-intro {
+.akko-intro, .altra-intro, .INKWELL-intro, .thermacell-intro, .pronto-intro, .nabuki-intro, .salon-intro, .bridewell-intro, .labeaute-intro {
   max-width: 480px;
   margin: 0;
   color: var(--text);
@@ -672,25 +671,25 @@ img {
   line-height: 1.65;
 }
 
-.akko-cover-image {
+.akko-cover-image, .altra-cover-image, .INKWELL-cover-image, .thermacell-cover-image, .pronto-cover-image, .nabuki-cover-image, .salon-cover-image, .bridewell-cover-image, .labeaute-cover-image {
   display: block;
   width: 100%;
   aspect-ratio: 1;
   object-fit: cover;
 }
 
-.akko-board-section {
+.akko-board-section, .altra-board-section, .INKWELL-board-section, .thermacell-board-section, .pronto-board-section, .nabuki-board-section, .salon-board-section, .bridewell-board-section, .labeaute-board-section {
   width: min(1200px, calc(100% - 64px));
   margin: 0 auto;
   padding: 3.5rem 0 4rem;
   border-top: 1px solid var(--line);
 }
 
-.akko-board-heading {
+.akko-board-heading, .altra-board-heading, .INKWELL-board-heading, .thermacell-board-heading, .pronto-board-heading, .nabuki-board-heading, .salon-board-heading, .bridewell-board-heading, .labeaute-board-heading {
   margin-bottom: 1.25rem;
 }
 
-.akko-board-heading h2 {
+.akko-board-heading h2, .altra-board-heading h2, .INKWELL-board-heading h2, .thermacell-board-heading h2, .pronto-board-heading h2, .nabuki-board-heading h2, .salon-board-heading h2, .bridewell-board-heading h2, .labeaute-board-heading h2 {
   margin: 0;
   color: var(--text);
   font-family: "liana", script;
@@ -699,7 +698,7 @@ img {
   line-height: 1;
 }
 
-.akko-board-description {
+.akko-board-description, .altra-board-description, .INKWELL-board-description, .thermacell-board-description, .pronto-board-description, .nabuki-board-description, .salon-board-description, .bridewell-board-description, .labeaute-board-description {
   max-width: 1000px;
   margin: 0.4rem 0 0;
   color: var(--text);
@@ -709,30 +708,31 @@ img {
   text-transform: uppercase;
 }
 
-.akko-artwork-row {
+.akko-artwork-row, .altra-artwork-row, .INKWELL-artwork-row, .thermacell-artwork-row, .pronto-artwork-row, .nabuki-artwork-row, .salon-artwork-row, .bridewell-artwork-row, .labeaute-artwork-row {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: start;
   gap: clamp(0.75rem, 2vw, 1.5rem);
 }
 
-.akko-artwork {
+.akko-artwork, .altra-artwork, .INKWELL-artwork, .thermacell-artwork, .pronto-artwork, .nabuki-artwork, .salon-artwork, .bridewell-artwork, .labeaute-artwork {
   min-width: 0;
   margin: 0;
 }
 
-.akko-artwork img {
+.akko-artwork img, .altra-artwork img, .INKWELL-artwork img, .thermacell-artwork img, .pronto-artwork img, .nabuki-artwork img, .salon-artwork img, .bridewell-artwork img, .labeaute-artwork img {
   display: block;
   width: 100%;
   height: auto;
   box-shadow: var(--shadow);
 }
 
-.altra-back {
+/* Undo added Altra campaign layout aliases
+.altra-back, .INKWELL-back, .thermacell-back {
   margin: 1.25rem 0 0 max(16px, calc((100% - 1200px) / 2));
 }
 
-.altra-cover {
+.altra-cover, .INKWELL-cover, .thermacell-cover {
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   align-items: center;
@@ -743,11 +743,11 @@ img {
   padding: 0 0 3rem;
 }
 
-.altra-cover-copy {
+.altra-cover-copy, .INKWELL-cover-copy, .thermacell-cover-copy {
   min-width: 0;
 }
 
-.altra-title {
+.altra-title, .INKWELL-title, .thermacell-title {
   margin: 0 0 0.6rem;
   color: var(--text);
   font-family: "liana", script;
@@ -756,7 +756,7 @@ img {
   line-height: 0.9;
 }
 
-.altra-campaign-name {
+.altra-campaign-name, .INKWELL-campaign-name, .thermacell-campaign-name  {
   margin: 0 0 1.25rem;
   font-size: 0.95rem;
   font-weight: 700;
@@ -764,7 +764,7 @@ img {
   text-transform: uppercase;
 }
 
-.altra-intro {
+.altra-intro, .INKWELL-intro, .thermacell-intro {
   max-width: 480px;
   margin: 0;
   color: var(--text);
@@ -773,25 +773,25 @@ img {
   line-height: 1.65;
 }
 
-.altra-cover-image {
+.altra-cover-image, .INKWELL-cover-image, .thermacell-cover-image {
   display: block;
   width: 100%;
   aspect-ratio: 1;
   object-fit: cover;
 }
 
-.altra-board-section {
+.altra-board-section, .INKWELL-board-section, .thermacell-board-section {
   width: min(1200px, calc(100% - 64px));
   margin: 0 auto;
   padding: 3.5rem 0 4rem;
   border-top: 1px solid var(--line);
 }
 
-.altra-board-heading {
+.altra-board-heading, .INKWELL-board-heading, .thermacell-board-heading {
   margin-bottom: 1.25rem;
 }
 
-.altra-board-heading h2 {
+.altra-board-heading h2, .INKWELL-board-heading h2, .thermacell-board-heading h2 {
   margin: 0;
   color: var(--text);
   font-family: "liana", script;
@@ -800,15 +800,8 @@ img {
   line-height: 1;
 }
 
-.altra-board-heading p {
+.altra-board-heading p, .INKWELL-board-heading p, .thermacell-board-heading p {
   margin: 0.4rem 0 0;
-  color: var(--muted);
-  font-size: 0.8rem;
-  font-weight: 600;
-}
-
-.altra-board-heading p.altra-board-description {
-  max-width: 1000px;
   color: var(--text);
   font-size: 0.76rem;
   font-weight: 700;
@@ -816,139 +809,160 @@ img {
   text-transform: uppercase;
 }
 
-.altra-artwork-row {
+.altra-artwork-row, .INKWELL-artwork-row, .thermacell-artwork-row {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: start;
   gap: clamp(0.75rem, 2vw, 1.5rem);
 }
 
-.altra-artwork {
+.altra-artwork, .INKWELL-artwork, .thermacell-artwork {
   min-width: 0;
   margin: 0;
 }
 
-.altra-artwork img {
+.altra-artwork img, .INKWELL-artwork img, .thermacell-artwork img {
   display: block;
   width: 100%;
   height: auto;
   box-shadow: var(--shadow);
 }
 
-.altra-artwork-row--single {
+.altra-artwork-row--single, .INKWELL-artwork-row--single, .thermacell-artwork-row--single {
   grid-template-columns: minmax(0, 1fr);
 }
 
-.altra-artwork-row--social {
+.altra-artwork-row--social, .INKWELL-artwork-row--social, .thermacell-artwork-row--social {
   grid-template-columns: minmax(0, 0.7fr) minmax(0, 0.7fr) minmax(0, 1.4fr);
 }
 
-.altra-artwork-row--social .altra-artwork:nth-child(-n + 2) img {
+.altra-artwork-row--social .altra-artwork:nth-child(-n + 2) img, .INKWELL-artwork-row--social .INKWELL-artwork:nth-child(-n + 2) img, .thermacell-artwork-row--social .thermacell-artwork:nth-child(-n + 2) img {
   aspect-ratio: 389 / 564;
   object-fit: cover;
 }
+*/
 
 @media (max-width: 820px) {
-  .akko-cover {
+  .akko-cover, .altra-cover, .INKWELL-cover, .thermacell-cover, .labeaute-cover, .labeute-cover, .labeate-cover, .pronto-cover, .salon-cover, .bridewell-cover, .nabuki-cover, .nakubi-cover {
     min-height: auto;
     gap: 2rem;
     padding: 1rem 0 3rem;
   }
 
-  .akko-title {
+  .akko-title, .altra-title, .INKWELL-title, .thermacell-title, .labeaute-title, .labeute-title, .labeate-title, .pronto-title, .salon-title, .bridewell-title, .nabuki-title, .nakubi-title {
     font-size: clamp(3rem, 8vw, 5rem);
   }
 
-  .altra-cover {
+  .labeaute-cover, .labeute-cover, .labeate-cover, .pronto-cover, .salon-cover, .bridewell-cover, .nabuki-cover, .nakubi-cover {
     min-height: auto;
     gap: 2rem;
     padding: 1rem 0 3rem;
   }
 
-  .altra-title {
-    font-size: 5rem;
+  .labeaute-title, .labeute-title, .labeate-title, .pronto-title, .salon-title, .bridewell-title, .nabuki-title, .nakubi-title {
+    font-size: clamp(3rem, 8vw, 5rem);
   }
 }
 
 @media (max-width: 600px) {
-  .akko-back {
+  .akko-back, .altra-back, .INKWELL-back, .thermacell-back, .pronto-back, .nabuki-back, .salon-back, .bridewell-back, .nakubi-back {
     margin-left: 16px;
   }
 
-  .akko-cover {
+  .akko-cover, .altra-cover, .INKWELL-cover, .thermacell-cover, .pronto-cover, .nabuki-cover, .salon-cover, .bridewell-cover, .nakubi-cover {
     grid-template-columns: 1fr;
     width: calc(100% - 32px);
     gap: 1.5rem;
   }
 
-  .akko-title {
+  .akko-title, .altra-title, .INKWELL-title, .thermacell-title, .bridewell-title, .pronto-title, .salon-title, .nabuki-title, .nakubi-title {
     font-size: clamp(2.8rem, 15vw, 3.6rem);
   }
 
-  .akko-intro {
+  .akko-intro, .altra-intro, .INKWELL-intro, .thermacell-intro, .bridewell-intro, .pronto-intro, .salon-intro, .nabuki-intro, .nakubi-intro {
     font-size: 0.85rem;
   }
 
-  .akko-cover-image {
+  .akko-cover-image, .altra-cover-image, .INKWELL-cover-image, .thermacell-cover-image, .bridewell-cover-image, .pronto-cover-image, .salon-cover-image, .nabuki-cover-image, .nakubi-cover-image {
     max-height: 440px;
   }
 
-  .akko-board-section {
+  .akko-board-section, .altra-board-section, .INKWELL-board-section, .thermacell-board-section, .bridewell-board-section, .pronto-board-section, .salon-board-section, .nabuki-board-section, .nakubi-board-section {
     width: calc(100% - 32px);
     padding: 2.5rem 0 3rem;
   }
 
-  .akko-board-heading h2 {
+  .akko-board-heading h2, .altra-board-heading h2, .INKWELL-board-heading h2, .thermacell-board-heading h2, .bridewell-board-heading h2, .pronto-board-heading h2, .salon-board-heading h2, .nabuki-board-heading h2, .nakubi-board-heading h2 {
     font-size: 2.8rem;
   }
 
-  .akko-artwork-row {
+  .akko-artwork-row, .altra-artwork-row, .INKWELL-artwork-row, .thermacell-artwork-row, .bridewell-artwork-row, .pronto-artwork-row, .salon-artwork-row, .nabuki-artwork-row, .nakubi-artwork-row {
     display: flex;
     gap: 0.75rem;
     overflow-x: auto;
     overscroll-behavior-x: contain;
     padding-bottom: 0.5rem;
     scroll-snap-type: x mandatory;
-    scrollbar-color: var(--accent) transparent;
   }
 
-  .akko-artwork {
+  .akko-artwork, .altra-artwork, .INKWELL-artwork, .thermacell-artwork, .bridewell-artwork, .pronto-artwork, .salon-artwork, .nabuki-artwork, .nakubi-artwork {
     flex: 0 0 min(78vw, 340px);
     scroll-snap-align: start;
   }
+}
+*/
 
-  .altra-back {
+.altra-artwork-row--single, .pronto-artwork-row--single, .nabuki-artwork-row--single, .salon-artwork-row--single, .bridewell-artwork-row--single, .labeaute-artwork-row--single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.altra-artwork-row--social, .pronto-artwork-row--social, .nabuki-artwork-row--social, .salon-artwork-row--social, .bridewell-artwork-row--social, .labeaute-artwork-row--social {
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 0.7fr) minmax(0, 1.4fr);
+}
+
+.altra-artwork-row--social .altra-artwork:nth-child(-n + 2) img,
+.pronto-artwork-row--social .pronto-artwork:nth-child(-n + 2) img,
+.nabuki-artwork-row--social .nabuki-artwork:nth-child(-n + 2) img,
+.salon-artwork-row--social .salon-artwork:nth-child(-n + 2) img,
+.bridewell-artwork-row--social .bridewell-artwork:nth-child(-n + 2) img,
+.labeaute-artwork-row--social .labeaute-artwork:nth-child(-n + 2) img {
+  aspect-ratio: 389 / 564;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  .labeaute-back {
     margin-left: 16px;
   }
 
-  .altra-cover {
+  .labeaute-title {
+    font-size: clamp(2.8rem, 15vw, 3.6rem);
+  }
+
+  .labeaute-intro {
+    font-size: 0.85rem;
+  }
+
+  .labeaute-board-heading h2 {
+    font-size: 2.8rem;
+  }
+
+  .altra-cover, .pronto-cover, .nabuki-cover, .salon-cover, .bridewell-cover, .labeaute-cover {
     grid-template-columns: 1fr;
     width: calc(100% - 32px);
     gap: 1.5rem;
   }
 
-  .altra-title {
-    font-size: 4.5rem;
-  }
-
-  .altra-intro {
-    font-size: 0.85rem;
-  }
-
-  .altra-cover-image {
+  .altra-cover-image, .pronto-cover-image, .nabuki-cover-image, .salon-cover-image, .bridewell-cover-image, .labeaute-cover-image {
     max-height: 440px;
   }
 
-  .altra-board-section {
+  .altra-board-section, .pronto-board-section, .nabuki-board-section, .salon-board-section, .bridewell-board-section, .labeaute-board-section {
     width: calc(100% - 32px);
     padding: 2.5rem 0 3rem;
   }
 
-  .altra-board-heading h2 {
-    font-size: 2.8rem;
-  }
-
-  .altra-artwork-row {
+  .altra-artwork-row, .pronto-artwork-row, .nabuki-artwork-row, .salon-artwork-row, .bridewell-artwork-row, .labeaute-artwork-row {
     display: flex;
     gap: 0.75rem;
     overflow-x: auto;
@@ -958,16 +972,26 @@ img {
     scrollbar-color: var(--accent) transparent;
   }
 
-  .altra-artwork {
+  .altra-artwork, .pronto-artwork, .nabuki-artwork, .salon-artwork, .bridewell-artwork, .labeaute-artwork {
     flex: 0 0 min(78vw, 340px);
     scroll-snap-align: start;
   }
 
-  .altra-artwork-row--single .altra-artwork {
+  .altra-artwork-row--single .altra-artwork,
+  .pronto-artwork-row--single .pronto-artwork,
+  .nabuki-artwork-row--single .nabuki-artwork,
+  .salon-artwork-row--single .salon-artwork,
+  .bridewell-artwork-row--single .bridewell-artwork,
+  .labeaute-artwork-row--single .labeaute-artwork {
     flex-basis: 100%;
   }
 
-  .altra-artwork-row--social .altra-artwork:nth-child(3) {
+  .altra-artwork-row--social .altra-artwork:nth-child(3),
+  .pronto-artwork-row--social .pronto-artwork:nth-child(3),
+  .nabuki-artwork-row--social .nabuki-artwork:nth-child(3),
+  .salon-artwork-row--social .salon-artwork:nth-child(3),
+  .bridewell-artwork-row--social .bridewell-artwork:nth-child(3),
+  .labeaute-artwork-row--social .labeaute-artwork:nth-child(3) {
     flex-basis: min(110vw, 480px);
   }
 }
@@ -1589,6 +1613,28 @@ p {
   width: min(100%, 980px);
 }
 
+.experience-skills-columns {
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+}
+
+.experience-skills-columns .experience-column {
+  width: 100%;
+  min-height: 0;
+  text-align: center;
+}
+
+.experience-skills-columns .experience-column + .experience-column {
+  border-left: 0;
+}
+
+.experience-icon {
+  display: block;
+  width: min(600px, 100%);
+  height: auto;
+  margin: 0 auto;
+}
+
 .experience-column {
   min-width: 0;
   min-height: 150px;
@@ -1829,7 +1875,10 @@ p {
     margin: 1rem 1rem 0 0;
   }
 }
-
+.tagline-image{
+  width: 1000px;
+  height: auto;
+}
 @media (max-width: 320px) {
   .nav {
     gap: 0.35rem;
@@ -1860,3 +1909,4 @@ p {
     margin-right: 3%;
   }
 }
+
